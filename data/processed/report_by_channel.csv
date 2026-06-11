@@ -1,0 +1,6 @@
+sales_channel,orders,completed_orders,cancelled_orders,returned_orders,unique_customers,total_net_revenue,total_gross_profit,avg_order_value,avg_profit_per_order,completion_rate_pct,cancellation_rate_pct,return_rate_pct,gross_margin_pct
+online_store,6917,6087,455,375,6352,2398685.71,966400.59,346.78,139.71,88.0,6.58,5.42,40.29
+marketplace,5002,4416,322,264,4687,1715048.29,692887.76,342.87,138.52,88.28,6.44,5.28,40.4
+mobile_app,4000,3524,275,201,3808,1357963.19,537881.75,339.49,134.47,88.1,6.88,5.03,39.61
+partner,2480,2164,187,129,2405,832566.06,337129.58,335.71,135.94,87.26,7.54,5.2,40.49
+direct_sales,1601,1409,115,77,1569,541609.06,217910.35,338.29,136.11,88.01,7.18,4.81,40.23

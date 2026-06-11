@@ -1,0 +1,11 @@
+metric,value
+rows_after_cleaning,20000.0
+columns_after_cleaning,24.0
+duplicated_order_ids,0.0
+missing_values_total,0.0
+completed_orders,17600.0
+cancelled_orders,1354.0
+returned_orders,1046.0
+total_net_revenue,6845872.31
+total_gross_profit,2752210.03
+avg_gross_margin_pct,-5.19

@@ -1,0 +1,4 @@
+customer_segment,orders,completed_orders,cancelled_orders,returned_orders,unique_customers,total_net_revenue,total_gross_profit,avg_order_value,avg_profit_per_order,completion_rate_pct,cancellation_rate_pct,return_rate_pct,gross_margin_pct
+low_value,8979,7907,591,481,8024,3067308.16,1236344.12,341.61,137.69,88.06,6.58,5.36,40.31
+mid_value,8074,7089,561,424,7331,2760802.93,1095632.23,341.94,135.7,87.8,6.95,5.25,39.69
+high_value,2947,2604,202,141,2853,1017761.22,420233.68,345.36,142.6,88.36,6.85,4.78,41.29
